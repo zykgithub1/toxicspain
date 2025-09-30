@@ -1,0 +1,47 @@
+{
+    "experiment_name": "spanish_toxic_detection_xlmr",
+    "random_seed": 42,
+    "model": {
+        "type": "xlm-roberta",
+        "pretrained_model_name": "xlm-roberta-large",
+        "max_length": 512,
+        "dropout_rate": 0.3
+    },
+    "training": {
+        "train_file": "data/train.csv",
+        "valid_file": "data/valid.csv",
+        "output_dir": "models/",
+        "num_train_epochs": 8,
+        "per_device_train_batch_size": 4,
+        "per_device_eval_batch_size": 8,
+        "warmup_ratio": 0.2,
+        "weight_decay": 0.01,
+        "learning_rate": 1e-5,
+        "fp16": true,
+        "evaluation_strategy": "epoch",
+        "logging_steps": 50,
+        "save_strategy": "epoch",
+        "load_best_model_at_end": true,
+        "metric_for_best_model": "f1",
+        "greater_is_better": true,
+        "label_smoothing": 0.1,
+        "gradient_accumulation_steps": 4
+    },
+    "cross_validation": {
+        "n_splits": 5,
+        "shuffle": true
+    },
+    "data_processing": {
+        "text_column": "text",
+        "label_column": "toxic",
+        "use_data_augmentation": true,
+        "augmentation_methods": [
+            "backtranslation",
+            "synonym_replacement",
+            "random_swap",
+            "random_deletion"
+        ],
+        "augmentation_probability": 0.4,
+        "class_weights": true
+    }
+} 

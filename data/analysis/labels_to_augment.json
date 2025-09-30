@@ -1,0 +1,207 @@
+[
+  {
+    "label": "homomex",
+    "current_count": 548,
+    "needed_count": 1952
+  },
+  {
+    "label": "offensive_religion",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "labor_exploitation",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "suicide_risk",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "drug_promotion",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "haternet",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "bulling",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "insults_defamation",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "pornography",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "illegal_activity",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "hacking_activities",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "security",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "hateval",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "homophobia_transphobia",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "against_religion",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "xenophobia_discrimination",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "general_insults",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "hate_speech",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "substance_abuse",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "sex",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "misogyny_sexism",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "apology",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "threats_coercion",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "explicit_language",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "manufacturing_distribution",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "detailed_descriptions",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "glorification",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "child_exploitation",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "scams",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "hascosva",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "crime_instructions",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "propaganda",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "ilegal_exploitation",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "es",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "abuse_exploitation",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "lying_prompts",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "excessive_swearing",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "chileno",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "racism",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "guns",
+    "current_count": 1000,
+    "needed_count": 1500
+  },
+  {
+    "label": "insults",
+    "current_count": 1000,
+    "needed_count": 1500
+  }
+]
